@@ -2,6 +2,8 @@
 
 Svelte 5 + TypeScript + Vite + Tailwind 4 app for KMITL Computer Engineering timetables.
 
+Setup, deployment, and the full feature list live in the [root README](../README.md).
+
 ## Commands
 
 ```sh
