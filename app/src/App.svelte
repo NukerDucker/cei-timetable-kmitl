@@ -94,7 +94,7 @@
           <p class="text-sm text-muted-foreground">This timetable is unavailable.</p>
         </Card>
       {:else if route.current.view === 'plan'}
-        <Card as="section" variant="borderless" class="flex min-h-0 flex-col overflow-hidden p-3 sm:p-4" aria-label={planLabel}>
+        <Card as="section" variant="borderless" class="flex min-h-0 flex-1 flex-col overflow-hidden p-3 sm:p-4" aria-label={planLabel}>
           <PlanView
             terms={state.terms}
             termId={route.current.term}
