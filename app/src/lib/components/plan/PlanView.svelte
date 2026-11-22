@@ -253,6 +253,14 @@
     }
   }
 
+  function digitParts(value: number): { char: string; stagger?: '1' | '2' }[] {
+    const chars = String(value).split('')
+    return chars.map((char, i) => ({
+      char,
+      stagger: i === chars.length - 2 ? '1' : i === chars.length - 1 ? '2' : undefined,
+    }))
+  }
+
   function closeFilters(open: boolean): void {
     if (!open) filtersAnchor?.querySelector<HTMLButtonElement>('button')?.focus()
   }
@@ -270,7 +278,14 @@
         <p class="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
           <span>{courses.length} {courses.length === 1 ? 'course' : 'courses'}</span>
           <span aria-live="polite">
-            {creditTotal} / {CREDIT_LIMIT} credits
+            {#key creditTotal}
+              <span class="t-digit-group is-animating">
+                {#each digitParts(creditTotal) as part (part.char + String(part.stagger ?? ''))}
+                  <span class="t-digit" data-stagger={part.stagger}>{part.char}</span>
+                {/each}
+              </span>
+            {/key}
+            / {CREDIT_LIMIT} credits
           </span>
           {#if overCredit}
             <Badge variant="destructive">Credit overflow</Badge>

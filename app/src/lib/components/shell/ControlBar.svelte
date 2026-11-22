@@ -63,11 +63,10 @@
     title={dark ? 'Use light appearance' : 'Use dark appearance'}
     onclick={toggleTheme}
   >
-    {#if dark}
-      <Sun class="size-4" />
-    {:else}
-      <Moon class="size-4" />
-    {/if}
+    <span class="t-icon-swap" data-state={dark ? 'dark' : 'light'} aria-hidden="true">
+      <Sun class="t-icon size-4" data-icon="dark" />
+      <Moon class="t-icon size-4" data-icon="light" />
+    </span>
   </Button>
 </nav>
 
