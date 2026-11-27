@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UQ 2-Year Master's Cost Infographic (Brisbane · Thai Student Guide)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', '"IBM Plex Sans Thai"', 'system-ui', 'sans-serif'],
+            sans: ['Inter', '"IBM Plex Sans Thai"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            uq: {
+              50: '#f5f2fa',
+              100: '#eae2f6',
+              200: '#d4c4ed',
+              300: '#b69ce0',
+              400: '#936dce',
+              500: '#7247b8',
+              600: '#593398',
+              700: '#49297d',
+              800: '#3d2467',
+              900: '#271546',
+            },
+            brisbane: {
+              50: '#fff8f3',
+              100: '#ffede0',
+              200: '#ffd7bc',
+              300: '#feb88c',
+              400: '#fc8f53',
+              500: '#f76d28',
+              600: '#e85318',
+            }
+          },
+          boxShadow: {
+            editorial: '0 1px 2px rgba(27, 20, 44, 0.04), 0 10px 28px -8px rgba(45, 25, 78, 0.08)',
+            card: '0 1px 2px rgba(27, 20, 44, 0.03), 0 4px 14px -4px rgba(27, 20, 44, 0.05)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    body {
+      font-family: 'Inter', 'IBM Plex Sans Thai', system-ui, -apple-system, sans-serif;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Smooth animated transitions for bar segments and indicators */
+    .bar-segment {
+      transition: width 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 250ms ease;
+    }
+
+    .living-bar {
+      transition: width 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .kpi-value {
+      transition: color 200ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .kpi-pulse {
+      transform: translateY(-1px);
+    }
+
+    /* Subtle custom range styling for optional exchange rate adjuster */
+    input[type="range"].fx-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 9999px;
+      background: rgba(114, 71, 184, 0.16);
+      outline: none;
+    }
+
+    input[type="range"].fx-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #593398;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(39, 21, 70, 0.28);
+      cursor: pointer;
+      transition: transform 140ms ease, background-color 140ms ease;
+    }
+
+    input[type="range"].fx-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.1);
+      background: #49297d;
+    }
+
+    input[type="range"].fx-slider::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #593398;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 6px rgba(39, 21, 70, 0.28);
+      cursor: pointer;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bar-segment, .living-bar, .kpi-value {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#f6f4f9] dark:bg-[#141219] text-[#1a1722] dark:text-[#f4f2f8] selection:bg-uq-200 selection:text-uq-900 dark:selection:bg-uq-700 dark:selection:text-white">
+  <!-- Main Infographic Canvas -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+    <div class="rounded-3xl bg-white dark:bg-[#1c1924] border border-uq-900/10 dark:border-white/10 shadow-editorial overflow-hidden">
+
+      <!-- Editorial Header Band -->
+      <header class="relative px-6 sm:px-9 pt-7 pb-7 sm:pt-9 sm:pb-8 bg-gradient-to-br from-uq-50 via-white to-brisbane-50/70 dark:from-[#261a3b] dark:via-[#1e1a28] dark:to-[#291d19] border-b border-uq-900/10 dark:border-white/10">
+        <!-- Decorative soft gradient orb -->
+        <div aria-hidden="true" class="pointer-events-none absolute -top-20 -right-20 w-72 h-72 rounded-full bg-uq-300/20 dark:bg-uq-500/15 blur-3xl"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute -bottom-24 left-12 w-64 h-64 rounded-full bg-brisbane-300/20 dark:bg-brisbane-500/10 blur-3xl"></div>
+
+        <div class="relative flex flex-col gap-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-uq-600/10 dark:bg-uq-400/15 text-uq-700 dark:text-uq-200 border border-uq-600/15 dark:border-uq-300/20">
+              <!-- UQ / Academic Emblem SVG -->
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"></path>
+              </svg>
+              <span>The University of Queensland · Brisbane</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-white/85 dark:bg-white/10 text-[#433e52] dark:text-[#d6d1e3] border border-black/10 dark:border-white/10 shadow-2xs">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Thai Student Guide · 2-Year Master's</span>
+              </span>
+              <button
+                type="button"
+                id="themeToggleBtn"
+                aria-label="Toggle color theme"
+                class="p-2 rounded-full bg-white/85 dark:bg-white/10 hover:bg-white dark:hover:bg-white/15 text-[#433e52] dark:text-[#e4e0ee] border border-black/10 dark:border-white/10 transition cursor-pointer"
+                title="Toggle light / dark appearance"
+              >
+                <!-- Sun icon (shown in dark mode) -->
+                <svg id="sunIcon" class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                </svg>
+                <!-- Moon icon (shown in light mode) -->
+                <svg id="moonIcon" class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
+            <div class="max-w-2xl">
+              <h1 class="font-display text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight leading-[1.15] text-[#181422] dark:text-white">
+                2-Year Master's Cost at UQ
+              </h1>
+              <p class="mt-2 text-sm sm:text-[15px] leading-relaxed text-[#524c63] dark:text-[#bdb7cc]">
+                Interactive budget planner in Australian dollars (AUD) and Thai baht (THB) covering tuition, share-house living in Brisbane, scholarships, part-time work, and Year 1 visa proof of funds.
+              </p>
+            </div>
+
+            <!-- Compact FX Pill + Adjuster Toggle -->
+            <div class="flex flex-col items-start lg:items-end gap-1.5 shrink-0">
+              <button
+                type="button"
+                id="fxToggleBtn"
+                aria-expanded="false"
+                aria-controls="fxPopoverPanel"
+                class="group inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white dark:bg-[#252130] hover:bg-uq-50/70 dark:hover:bg-[#2c273a] text-[#262133] dark:text-[#ece8f5] border border-uq-900/15 dark:border-white/15 shadow-2xs transition cursor-pointer"
+              >
+                <span class="text-uq-700 dark:text-uq-300 font-semibold">FX Rate:</span>
+                <span id="fxBadgeText" class="font-semibold tabular-nums">1 AUD = 23.00 THB</span>
+                <span class="text-[11px] px-1.5 py-0.5 rounded bg-uq-100 dark:bg-uq-800/70 text-uq-700 dark:text-uq-200 group-hover:bg-uq-200/80 transition">Adjust</span>
+              </button>
+              <span class="text-[11px] text-[#6d677d] dark:text-[#9f99b0]">
+                Base tuition A$125,000 · Reference gross pool A$191,500
+              </span>
+            </div>
+          </div>
+
+          <!-- Optional FX Rate Adjustment Drawer -->
+          <div id="fxPopoverPanel" class="hidden rounded-2xl bg-white/95 dark:bg-[#24202f] border border-uq-900/15 dark:border-white/15 p-4 shadow-card">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-uq-700 dark:text-uq-300">Exchange Rate Assumption</div>
+                <p class="text-xs text-[#5d576e] dark:text-[#b2acc2] mt-0.5">
+                  Defaults to <strong class="font-semibold text-[#1e192b] dark:text-white">23 THB / 1 AUD</strong>. Slide between 20.00 and 27.00 THB or reset anytime.
+                </p>
+              </div>
+              <div class="flex items-center gap-3">
+                <span id="fxSliderReadout" class="px-2.5 py-1 rounded-lg bg-uq-50 dark:bg-uq-900/60 text-xs font-bold text-uq-800 dark:text-uq-200 border border-uq-200 dark:border-uq-700/60 tabular-nums">
+                  23.00 THB
+                </span>
+                <button
+                  type="button"
+                  id="fxResetBtn"
+                  class="px-2.5 py-1 rounded-lg text-xs font-medium text-uq-700 dark:text-uq-300 hover:bg-uq-100 dark:hover:bg-white/10 transition cursor-pointer"
+                >
+                  Reset (23)
+                </button>
+              </div>
+            </div>
+            <div class="mt-3 flex items-center gap-3">
+              <span class="text-[11px] font-medium text-[#6f6980] dark:text-[#9d97ae] tabular-nums">20.00</span>
+              <input
+                id="fxSlider"
+                type="range"
+                min="20"
+                max="27"
+                step="0.25"
+                value="23"
+                aria-label="Exchange rate in Thai baht per Australian dollar"
+                class="fx-slider flex-1"
+              />
+              <span class="text-[11px] font-medium text-[#6f6980] dark:text-[#9d97ae] tabular-nums">27.00</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Interactive Controls Strip -->
+      <section aria-label="Scholarship and part-time work controls" class="px-6 sm:px-9 py-5 bg-[#faf8fd] dark:bg-[#191621] border-b border-uq-900/10 dark:border-white/10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <!-- Scholarship Selector (Single Choice) -->
+          <div class="lg:col-span-7">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <label class="text-xs font-bold uppercase tracking-wider text-[#4b445c] dark:text-[#c7c1d6]">
+                UQ Scholarship <span class="font-normal normal-case text-[#736d84] dark:text-[#9b95ac]">(only one allowed · applies to A$125,000 tuition)</span>
+              </label>
+              <span id="scholarshipSavingsPill" class="text-xs font-semibold text-uq-700 dark:text-uq-300 tabular-nums">
+                Saves A$25,000 (575k THB)
+              </span>
+            </div>
+            <div id="scholarshipGroup" role="radiogroup" aria-label="UQ Scholarship percentage" class="grid grid-cols-4 gap-2">
+              <button
+                type="button"
+                role="radio"
+                aria-checked="false"
+                data-s="0"
+                class="sc-btn group relative flex flex-col items-center justify-center py-2.5 px-2 rounded-xl border text-sm font-semibold transition cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-uq-500"
+              >
+                <span>None</span>
+                <span class="text-[11px] font-normal opacity-75">0% off</span>
+              </button>
+              <button
+                type="button"
+                role="radio"
+                aria-checked="false"
+                data-s="0.1"
+                class="sc-btn group relative flex flex-col items-center justify-center py-2.5 px-2 rounded-xl border text-sm font-semibold transition cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-uq-500"
+              >
+                <span>10%</span>
+                <span class="text-[11px] font-normal opacity-75">-A$12.5k</span>
+              </button>
+              <button
+                type="button"
+                role="radio"
+                aria-checked="true"
+                data-s="0.2"
+                class="sc-btn group relative flex flex-col items-center justify-center py-2.5 px-2 rounded-xl border text-sm font-semibold transition cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-uq-500"
+              >
+                <span>20%</span>
+                <span class="text-[11px] font-normal opacity-80">-A$25.0k</span>
+              </button>
+              <button
+                type="button"
+                role="radio"
+                aria-checked="false"
+                data-s="0.25"
+                class="sc-btn group relative flex flex-col items-center justify-center py-2.5 px-2 rounded-xl border text-sm font-semibold transition cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-uq-500"
+              >
+                <span>25%</span>
+                <span class="text-[11px] font-normal opacity-75">-A$31.25k</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Part-Time Work Toggle -->
+          <div class="lg:col-span-5">
+            <label
+              for="wk"
+              class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white dark:bg-[#231f2e] border border-uq-900/12 dark:border-white/12 hover:border-uq-400/60 dark:hover:border-uq-400/50 transition cursor-pointer select-none shadow-2xs"
+            >
+              <input
+                type="checkbox"
+                id="wk"
+                class="mt-0.5 w-5 h-5 rounded-md accent-uq-600 border-gray-300 focus:ring-uq-500 cursor-pointer shrink-0"
+              />
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-sm font-semibold text-[#1d1829] dark:text-white">Part-time work offset</span>
+                  <span id="workBadge" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-gray-100 dark:bg-white/10 text-[#5c566e] dark:text-[#b4aec4]">
+                    Off
+                  </span>
+                </div>
+                <p class="text-xs text-[#5d576e] dark:text-[#b1abc2] mt-0.5 leading-snug">
+                  ~A$22,000/year gross = <strong class="font-semibold text-[#2a2438] dark:text-white">A$44,000</strong> over 2 years deducted from net family cost.
+                </p>
+              </div>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Infographic Body -->
+      <div class="px-6 sm:px-9 py-7 space-y-8">
+
+        <!-- 1. Three Top KPI Summary Cards -->
+        <section aria-label="Two-year cost summary">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- KPI 1: Total, 2 years (AUD) -->
+            <div class="rounded-2xl p-5 bg-gradient-to-b from-uq-50/80 to-white dark:from-[#281e3b] dark:to-[#221e2d] border border-uq-600/20 dark:border-uq-400/25 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-uq-700 dark:text-uq-300">Total, 2 years</span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-uq-600/10 dark:bg-uq-400/15 text-uq-800 dark:text-uq-200">Net AUD</span>
+              </div>
+              <div id="ta" class="kpi-value mt-2.5 font-display text-3xl sm:text-[32px] font-extrabold tracking-tight text-[#171222] dark:text-white tabular-nums">
+                A$166,500
+              </div>
+              <p id="taSub" class="mt-1.5 text-xs text-[#5d576e] dark:text-[#b2acc3]">
+                After 20% scholarship · no work offset
+              </p>
+            </div>
+
+            <!-- KPI 2: In Thai Baht (Millions) -->
+            <div class="rounded-2xl p-5 bg-gradient-to-b from-brisbane-50/90 to-white dark:from-[#2e201b] dark:to-[#221e2d] border border-brisbane-500/20 dark:border-brisbane-400/25 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-brisbane-600 dark:text-brisbane-300">In Thai baht</span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-brisbane-500/12 dark:bg-brisbane-400/15 text-brisbane-600 dark:text-brisbane-200">2-Year Total</span>
+              </div>
+              <div id="tt" class="kpi-value mt-2.5 font-display text-3xl sm:text-[32px] font-extrabold tracking-tight text-[#171222] dark:text-white tabular-nums">
+                3.83M THB
+              </div>
+              <p id="ttSub" class="mt-1.5 text-xs text-[#5d576e] dark:text-[#b2acc3]">
+                Approx. 3,829,500 THB at 23 THB/AUD
+              </p>
+            </div>
+
+            <!-- KPI 3: Family Pays Per Year -->
+            <div class="rounded-2xl p-5 bg-[#faf9fc] dark:bg-[#221e2d] border border-uq-900/12 dark:border-white/12 shadow-card">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#484259] dark:text-[#c5bfd6]">Family pays per year</span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-black/5 dark:bg-white/10 text-[#4c465e] dark:text-[#cfc9de]">Annual Avg</span>
+              </div>
+              <div id="py" class="kpi-value mt-2.5 font-display text-3xl sm:text-[32px] font-extrabold tracking-tight text-[#171222] dark:text-white tabular-nums">
+                1.91M THB
+              </div>
+              <p id="pySub" class="mt-1.5 text-xs text-[#5d576e] dark:text-[#b2acc3]">
+                A$83,250 / year average across 2 years
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Where the Money Goes (Stacked Bar + Breakdown List) -->
+        <section aria-labelledby="moneyGoesHeading" class="rounded-2xl p-5 sm:p-6 bg-[#fcfbfe] dark:bg-[#201c2b] border border-uq-900/10 dark:border-white/10 shadow-card">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 id="moneyGoesHeading" class="font-display text-lg sm:text-xl font-bold text-[#191424] dark:text-white">
+                Where the money goes
+              </h2>
+              <p class="text-xs sm:text-sm text-[#5f5970] dark:text-[#b3adc4] mt-0.5">
+                2-year breakdown against the <strong class="font-semibold text-[#231d32] dark:text-white">A$191,500</strong> reference gross pool (<span class="inline-flex items-center gap-1 font-medium text-[#5f5970] dark:text-[#b3adc4]"><span class="inline-block w-2.5 h-2.5 rounded-xs bg-[#9ca3af]/60"></span>grey = saved by scholarship</span>).
+              </p>
+            </div>
+            <div id="grossSummaryBadge" class="text-xs font-semibold px-3 py-1.5 rounded-xl bg-uq-50 dark:bg-uq-900/50 text-uq-800 dark:text-uq-200 border border-uq-200/80 dark:border-uq-700/50 self-start sm:self-auto tabular-nums">
+              Post-scholarship gross: A$166,500
+            </div>
+          </div>
+
+          <!-- Segmented Stacked Bar -->
+          <div class="mb-5">
+            <div
+              id="bar"
+              role="img"
+              aria-label="Stacked horizontal bar showing tuition, living, insurance/books/fees, visa/flights/setup, and scholarship savings"
+              class="flex h-8 sm:h-9 w-full rounded-xl overflow-hidden bg-gray-200/70 dark:bg-white/10 p-0.5 gap-0.5 border border-black/10 dark:border-white/10"
+            ></div>
+            <!-- Compact Legend Strip -->
+            <div id="barLegendChips" class="flex flex-wrap items-center gap-x-4 gap-y-1.5 mt-2.5 text-xs text-[#575168] dark:text-[#b5afd0]"></div>
+          </div>
+
+          <!-- Detailed Breakdown Rows -->
+          <div id="leg" class="divide-y divide-uq-900/10 dark:divide-white/10 border-t border-b border-uq-900/10 dark:border-white/10"></div>
+        </section>
+
+        <!-- 3. Bottom Two-Column Grid: Monthly Share-House Living + Year 1 Visa Proof of Funds -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+          <!-- Monthly Living Costs in a Share House (7 cols) -->
+          <section aria-labelledby="livingHeading" class="lg:col-span-7 rounded-2xl p-5 sm:p-6 bg-[#fcfbfe] dark:bg-[#201c2b] border border-uq-900/10 dark:border-white/10 shadow-card">
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div>
+                <h2 id="livingHeading" class="font-display text-lg font-bold text-[#191424] dark:text-white">
+                  Monthly living costs in a share house
+                </h2>
+                <p class="text-xs sm:text-sm text-[#5f5970] dark:text-[#b3adc4] mt-0.5">
+                  Typical Brisbane student share-house budget (4.33 weeks/month).
+                </p>
+              </div>
+              <span class="shrink-0 text-xs font-semibold px-2.5 py-1 rounded-lg bg-brisbane-100/90 dark:bg-brisbane-500/20 text-brisbane-600 dark:text-brisbane-200">
+                Brisbane
+              </span>
+            </div>
+
+            <div id="liv" class="space-y-3.5"></div>
+          </section>
+
+          <!-- Visa Proof of Funds, Year 1 Highlight Card (5 cols) -->
+          <section aria-labelledby="visaHeading" class="lg:col-span-5 rounded-2xl p-5 sm:p-6 bg-gradient-to-br from-uq-800 via-uq-700 to-uq-900 text-white shadow-editorial border border-uq-400/30 relative overflow-hidden">
+            <div aria-hidden="true" class="pointer-events-none absolute -right-12 -top-12 w-44 h-44 rounded-full bg-white/10 blur-2xl"></div>
+            <div aria-hidden="true" class="pointer-events-none absolute -left-12 -bottom-12 w-40 h-40 rounded-full bg-brisbane-400/20 blur-2xl"></div>
+
+            <div class="relative">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-white/15 text-uq-100 border border-white/15">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+                <span>Australian Student Visa (Subclass 500)</span>
+              </div>
+
+              <h2 id="visaHeading" class="font-display text-lg sm:text-xl font-bold text-white mt-3">
+                Visa proof of funds, year 1
+              </h2>
+
+              <div id="vf" class="mt-2 font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-white tabular-nums">
+                A$80,672 (about 1.86M THB)
+              </div>
+
+              <!-- Transparent Formula Line-Items -->
+              <div id="vfBreakdown" class="mt-4 rounded-xl bg-black/20 border border-white/10 p-3.5 space-y-2 text-xs text-uq-100 tabular-nums"></div>
+
+              <div class="mt-4 flex items-start gap-2.5 rounded-xl bg-amber-300/15 border border-amber-200/30 p-3 text-xs leading-relaxed text-amber-50">
+                <svg class="w-4 h-4 text-amber-200 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                <p>
+                  Year 1 tuition + A$29,710 living + insurance + travel. <strong>Savings must be accessible.</strong>
+                </p>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <!-- Subtle Footer Note -->
+      <footer class="px-6 sm:px-9 py-4 bg-[#f5f3f9] dark:bg-[#171420] border-t border-uq-900/10 dark:border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#69637a] dark:text-[#9f99b0]">
+        <span>Planning estimates for a 2-year Master's degree at UQ · Interactive scenario model</span>
+        <span id="footerRateNote" class="tabular-nums">Rate: 23.00 THB / 1 AUD</span>
+      </footer>
+
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      // Core financial state & constants
+      let R = 23;       // Default exchange rate: 23 THB per 1 AUD
+      let s = 0.2;      // Default scholarship: 20%
+      let w = false;    // Part-time work offset toggle
+
+      const BASE_TUITION = 125000;
+      const GROSS_POOL_REF = 191500; // A$125,000 + A$56,000 + A$5,500 + A$5,000
+      const WORK_OFFSET_2Y = 44000;  // ~A$22,000/year gross over 2 years
+
+      const COLORS = {
+        tuition: '#593398',   // UQ signature royal purple
+        living: '#e85318',    // Warm Brisbane terracotta / sunset orange
+        insurance: '#0f9b74', // Teal / emerald
+        setup: '#d99100',     // Golden ochre
+        saved: '#9ca3af',     // Neutral grey for scholarship savings
+        work: '#1677c7'       // Crisp blue for part-time work offset
+      };
+
+      const f = (n) => Math.round(n).toLocaleString('en-US');
+      const m = (a) => (a * R / 1e6).toFixed(2) + 'M';
+
+      function pulseKpis() {
+        document.querySelectorAll('.kpi-value').forEach((el) => {
+          el.classList.add('kpi-pulse');
+          window.clearTimeout(el._pulseTimer);
+          el._pulseTimer = window.setTimeout(() => el.classList.remove('kpi-pulse'), 180);
+        });
+      }
+
+      function updateScholarshipButtons() {
+        document.querySelectorAll('.sc-btn').forEach((btn) => {
+          const val = parseFloat(btn.dataset.s);
+          const active = Math.abs(val - s) < 1e-9;
+          btn.setAttribute('aria-checked', String(active));
+
+          if (active) {
+            btn.className =
+              'sc-btn group relative flex flex-col items-center justify-center py-2.5 px-2 rounded-xl border-2 border-uq-600 dark:border-uq-400 bg-uq-600 dark:bg-uq-500 text-white text-sm font-semibold shadow-sm transition cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-uq-500';
+          } else {
+            btn.className =
+              'sc-btn group relative flex flex-col items-center justify-center py-2.5 px-2 rounded-xl border border-uq-900/12 dark:border-white/12 bg-white dark:bg-[#231f2e] hover:border-uq-400/70 dark:hover:border-uq-400/50 hover:bg-uq-50/60 dark:hover:bg-[#2a2538] text-[#262133] dark:text-[#e6e1f2] text-sm font-semibold transition cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-uq-500';
+          }
+        });
+      }
+
+      function render() {
+        const scholarshipSaved = BASE_TUITION * s;
+        const t = BASE_TUITION * (1 - s);
+        const L = 56000;
+        const I = 5500;
+        const O = 5000;
+        const gross = t + L + I + O;
+        const off = w ? WORK_OFFSET_2Y : 0;
+        const net = gross - off;
+
+        // Update FX badges & footer
+        const rateFormatted = Number.isInteger(R) ? R.toFixed(0) : R.toFixed(2);
+        document.getElementById('fxBadgeText').textContent = `1 AUD = ${R.toFixed(2)} THB`;
+        document.getElementById('fxSliderReadout').textContent = `${R.toFixed(2)} THB`;
+        document.getElementById('footerRateNote').textContent = `Rate: ${R.toFixed(2)} THB / 1 AUD`;
+
+        // Update scholarship savings indicator
+        const savedPctLabel = Math.round(s * 100);
+        const savedThbK = f(scholarshipSaved * R / 1000);
+        document.getElementById('scholarshipSavingsPill').textContent =
+          s > 0
+            ? `${savedPctLabel}% scholarship saves A$${f(scholarshipSaved)} (${savedThbK}k THB)`
+            : 'No scholarship applied (A$0 saved)';
+
+        // Update part-time work badge
+        const workBadge = document.getElementById('workBadge');
+        if (w) {
+          workBadge.textContent = '-A$44,000 offset';
+          workBadge.className =
+            'text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-200';
+        } else {
+          workBadge.textContent = 'Off';
+          workBadge.className =
+            'text-[11px] font-semibold px-2 py-0.5 rounded-full bg-gray-100 dark:bg-white/10 text-[#5c566e] dark:text-[#b4aec4]';
+        }
+
+        // Top 3 KPI cards
+        document.getElementById('ta').textContent = 'A$' + f(net);
+        document.getElementById('tt').textContent = m(net) + ' THB';
+        document.getElementById('py').textContent = m(net / 2) + ' THB';
+
+        const scText = s > 0 ? `${Math.round(s * 100)}% scholarship` : 'no scholarship';
+        const wkText = w ? '−A$44,000 part-time work' : 'no work offset';
+        document.getElementById('taSub').textContent = `After ${scText} · ${wkText}`;
+        document.getElementById('ttSub').textContent = `Approx. ${f(net * R)} THB at ${rateFormatted} THB/AUD`;
+        document.getElementById('pySub').textContent = `A$${f(net / 2)} / year average across 2 years`;
+
+        document.getElementById('grossSummaryBadge').textContent =
+          w
+            ? `Gross A$${f(gross)} → Net A$${f(net)}`
+            : `Post-scholarship gross: A$${f(gross)}`;
+
+        // Stacked bar segments out of reference gross pool (A$191,500)
+        const segments = [
+          { label: 'Tuition', amount: t, color: COLORS.tuition },
+          { label: 'Living', amount: L, color: COLORS.living },
+          { label: 'Insurance, books, fees', amount: I, color: COLORS.insurance },
+          { label: 'Visa, flights, setup', amount: O, color: COLORS.setup },
+          { label: 'Saved by scholarship', amount: scholarshipSaved, color: COLORS.saved, isSaved: true }
+        ];
+
+        let barHtml = '';
+        let legendChipsHtml = '';
+        segments.forEach((seg) => {
+          const pct = (seg.amount / GROSS_POOL_REF) * 100;
+          if (pct > 0.05) {
+            const titleText = `${seg.label}: A$${f(seg.amount)} (${pct.toFixed(1)}% of A$191,500)`;
+            barHtml += `<div class="bar-segment h-full rounded-xs ${seg.isSaved ? 'opacity-75' : ''}" style="width:${pct.toFixed(4)}%;background:${seg.color}" title="${titleText}"></div>`;
+          }
+          if (!seg.isSaved || seg.amount > 0) {
+            legendChipsHtml += `
+              <span class="inline-flex items-center gap-1.5 ${seg.isSaved ? 'text-[#736d84] dark:text-[#9c96ad]' : ''}">
+                <span class="inline-block w-2.5 h-2.5 rounded-xs shrink-0" style="background:${seg.color}"></span>
+                <span>${seg.label}</span>
+                <strong class="font-semibold text-[#231d32] dark:text-[#e6e1f2] tabular-nums">${pct.toFixed(0)}%</strong>
+              </span>
+            `;
+          }
+        });
+
+        document.getElementById('bar').innerHTML = barHtml;
+        document.getElementById('barLegendChips').innerHTML = legendChipsHtml;
+
+        // Detailed breakdown table rows
+        const rows = [
+          ['Tuition (2 years)', t, COLORS.tuition, s > 0 ? `${Math.round(100 - s * 100)}% of A$125,000 base` : 'Full A$125,000 tuition'],
+          ['Living (share house, 2 years)', L, COLORS.living, '~A$2,333 / month average'],
+          ['Insurance, books, fees', I, COLORS.insurance, 'OSHC health cover, course materials & fees'],
+          ['Visa, flights, setup', O, COLORS.setup, 'Subclass 500 visa, airfare & arrival setup']
+        ];
+
+        let legHtml = '';
+        rows.forEach(([label, amt, col, note]) => {
+          const thbK = f(amt * R / 1000);
+          legHtml += `
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 py-3 text-sm">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-3 h-3 rounded-xs shrink-0" style="background:${col}"></span>
+                <div class="min-w-0">
+                  <span class="font-medium text-[#1b1627] dark:text-white">${label}</span>
+                  <span class="hidden md:inline text-xs text-[#6f6980] dark:text-[#9e98b0] ml-2">· ${note}</span>
+                </div>
+              </div>
+              <div class="flex items-baseline justify-between sm:justify-end gap-3 pl-5 sm:pl-0 tabular-nums shrink-0">
+                <span class="font-semibold text-[#1b1627] dark:text-white">A$${f(amt)}</span>
+                <span class="text-xs font-medium px-2 py-0.5 rounded-md bg-gray-100 dark:bg-white/10 text-[#554f66] dark:text-[#c2bcd2] min-w-[78px] text-right">
+                  ${thbK}k THB
+                </span>
+              </div>
+            </div>
+          `;
+        });
+
+        if (scholarshipSaved > 0) {
+          legHtml += `
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 py-3 text-sm bg-gray-50/80 dark:bg-white/[0.03] -mx-2 px-2 rounded-lg">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-3 h-3 rounded-xs shrink-0" style="background:${COLORS.saved}"></span>
+                <span class="font-medium text-[#524c63] dark:text-[#c2bcd2]">Scholarship savings (${savedPctLabel}% off tuition)</span>
+              </div>
+              <div class="flex items-baseline justify-between sm:justify-end gap-3 pl-5 sm:pl-0 tabular-nums shrink-0">
+                <span class="font-semibold text-[#524c63] dark:text-[#c2bcd2]">−A$${f(scholarshipSaved)}</span>
+                <span class="text-xs font-medium px-2 py-0.5 rounded-md bg-gray-200/70 dark:bg-white/10 text-[#524c63] dark:text-[#b7b1c8] min-w-[78px] text-right">
+                  −${savedThbK}k THB
+                </span>
+              </div>
+            </div>
+          `;
+        }
+
+        if (w) {
+          legHtml += `
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 py-3 text-sm bg-emerald-50/70 dark:bg-emerald-950/25 -mx-2 px-2 rounded-lg">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-3 h-3 rounded-xs shrink-0" style="background:${COLORS.work}"></span>
+                <span class="font-semibold text-emerald-900 dark:text-emerald-200">Part-time work offset</span>
+              </div>
+              <div class="flex items-baseline justify-between sm:justify-end gap-3 pl-5 sm:pl-0 tabular-nums shrink-0">
+                <span class="font-bold text-emerald-800 dark:text-emerald-300">−A$${f(off)}</span>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded-md bg-emerald-100 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-200 min-w-[78px] text-right">
+                  −${f(off * R / 1000)}k THB
+                </span>
+              </div>
+            </div>
+          `;
+        }
+
+        document.getElementById('leg').innerHTML = legHtml;
+
+        // Monthly living costs in a share house
+        const lv = [
+          { label: 'Rent (A$350 per week)', amt: 1517, sub: 'Share house room in Brisbane' },
+          { label: 'Food (A$120 per week)', amt: 520, sub: 'Groceries & casual meals' },
+          { label: 'Phone, transport, misc', amt: 296, sub: 'SIM plan, Go Card & essentials' }
+        ];
+        const maxRent = 1517;
+        let livHtml = '';
+
+        lv.forEach((item) => {
+          const pct = (item.amt / maxRent) * 100;
+          livHtml += `
+            <div>
+              <div class="flex items-baseline justify-between gap-2 text-sm">
+                <span class="font-medium text-[#1d1829] dark:text-white">${item.label}</span>
+                <span class="tabular-nums shrink-0 font-semibold text-[#1d1829] dark:text-white">
+                  A$${f(item.amt)}
+                  <span class="text-xs font-normal text-[#686279] dark:text-[#aba5bd] ml-1.5">· ${f(item.amt * R)} THB</span>
+                </span>
+              </div>
+              <div class="mt-1.5 h-2.5 w-full rounded-full bg-brisbane-100 dark:bg-white/10 overflow-hidden">
+                <div class="living-bar h-full rounded-full" style="width:${pct.toFixed(2)}%;background:${COLORS.living}"></div>
+              </div>
+            </div>
+          `;
+        });
+
+        const monthlyTotalAud = 2333;
+        const monthlyTotalThb = monthlyTotalAud * R;
+        livHtml += `
+          <div class="pt-3 mt-2 border-t border-uq-900/10 dark:border-white/10 flex items-center justify-between gap-2">
+            <span class="text-sm font-bold text-[#191424] dark:text-white">Monthly share-house total</span>
+            <span class="text-sm sm:text-base font-extrabold text-brisbane-600 dark:text-brisbane-300 tabular-nums">
+              Total A$${f(monthlyTotalAud)} per month, about ${f(monthlyTotalThb)} THB
+            </span>
+          </div>
+        `;
+
+        document.getElementById('liv').innerHTML = livHtml;
+
+        // Visa proof of funds, year 1
+        const year1Tuition = 60952 * (1 - s);
+        const year1Living = 29710;
+        const year1Insurance = 1300;
+        const year1Travel = 900;
+        const vf = year1Tuition + year1Living + year1Insurance + year1Travel;
+
+        document.getElementById('vf').textContent = `A$${f(vf)} (about ${m(vf)} THB)`;
+        document.getElementById('vfBreakdown').innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span>Year 1 tuition (${100 - savedPctLabel}% of A$60,952)</span>
+            <span class="font-semibold text-white">A$${f(year1Tuition)}</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <span>Living requirement (Year 1)</span>
+            <span class="font-semibold text-white">A$${f(year1Living)}</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <span>OSHC health insurance</span>
+            <span class="font-semibold text-white">A$${f(year1Insurance)}</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <span>Travel & arrival allowance</span>
+            <span class="font-semibold text-white">A$${f(year1Travel)}</span>
+          </div>
+          <div class="pt-2 border-t border-white/15 flex items-center justify-between gap-2 text-white font-bold">
+            <span>Total liquid proof required</span>
+            <span>A$${f(vf)} · ${f(vf * R)} THB</span>
+          </div>
+        `;
+      }
+
+      // Scholarship radio buttons
+      document.querySelectorAll('.sc-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          s = parseFloat(btn.dataset.s);
+          updateScholarshipButtons();
+          render();
+          pulseKpis();
+        });
+      });
+
+      // Part-time work checkbox
+      document.getElementById('wk').addEventListener('change', (e) => {
+        w = e.target.checked;
+        render();
+        pulseKpis();
+      });
+
+      // FX drawer toggle & slider
+      const fxToggleBtn = document.getElementById('fxToggleBtn');
+      const fxPopoverPanel = document.getElementById('fxPopoverPanel');
+      const fxSlider = document.getElementById('fxSlider');
+      const fxResetBtn = document.getElementById('fxResetBtn');
+
+      fxToggleBtn.addEventListener('click', () => {
+        const isOpen = !fxPopoverPanel.classList.contains('hidden');
+        fxPopoverPanel.classList.toggle('hidden', isOpen);
+        fxToggleBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      fxSlider.addEventListener('input', (e) => {
+        R = parseFloat(e.target.value);
+        render();
+        pulseKpis();
+      });
+
+      fxResetBtn.addEventListener('click', () => {
+        R = 23;
+        fxSlider.value = '23';
+        render();
+        pulseKpis();
+      });
+
+      // Theme toggle (syncs with system preference initially)
+      const rootEl = document.documentElement;
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (prefersDark) {
+        rootEl.classList.add('dark');
+      }
+
+      document.getElementById('themeToggleBtn').addEventListener('click', () => {
+        rootEl.classList.toggle('dark');
+      });
+
+      // Initial render
+      updateScholarshipButtons();
+      render();
+    })();
+  </script>
+</body>
+</html>
